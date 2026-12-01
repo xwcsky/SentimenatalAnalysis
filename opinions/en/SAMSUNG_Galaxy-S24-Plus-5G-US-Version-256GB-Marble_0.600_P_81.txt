@@ -1,0 +1,1 @@
+Phone appears nice and works except the selfie camera has multiple spots in it causing it to blur as well and won't focus so cannot take selfie photos. And due to that the face detection will not work.
